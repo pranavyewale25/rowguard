@@ -1,0 +1,26 @@
+[dataset]
+required_columns = ["order_id", "customer_email", "amount", "status", "created_at"]
+allow_extra_columns = false
+unique_by = ["order_id"]
+min_rows = 1
+
+[columns.order_id]
+type = "integer"
+required = true
+
+[columns.customer_email]
+type = "email"
+required = true
+
+[columns.amount]
+type = "number"
+required = true
+
+[columns.status]
+type = "string"
+required = true
+allowed_values = ["paid", "pending", "refunded"]
+
+[columns.created_at]
+type = "date"
+required = true

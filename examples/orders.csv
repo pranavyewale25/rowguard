@@ -1,0 +1,3 @@
+order_id,customer_email,amount,status,created_at
+1001,sam@example.com,42.50,paid,2026-12-01
+1002,lee@example.org,18.00,pending,2026-12-02
